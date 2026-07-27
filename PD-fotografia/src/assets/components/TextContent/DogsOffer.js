@@ -61,6 +61,9 @@ export const cardsContent = [
     //   trzecia karta
     desc5: "12 zdjęć - 500zł",
     desc6: "Możliwość dokupienia kolejnego ujęcia w cenie 30 zł",
+    //   czwarta karta
+    desc7: "30 zdjęć - 1100 zł",
+    desc8: "Zdjęcia wybrane przeze mnie, odbitki z sesji gratis",
   },
   {
     label: "Eksterierowa",

@@ -50,9 +50,12 @@ export function OfferCards({props: data}) {
             <TabPanel
               key={value}
               value={value}
-              className='rounded-[20px]  mt-16 space-y-6   w-[100%] relative left-[-10]  flex flex-col md:flex-row justify-center items-center space-x-6 pb-10 '
+              className={`rounded-[20px]  mt-16   w-[100%] relative left-[-10]  flex flex-col md:flex-row md:flex-wrap justify-center items-center gap-6 pb-10 ${
+                // four packages: keep a 2x2 grid on wide screens instead of a 3+1 row
+                descCount >= 7 ? "lg:max-w-[760px] mx-auto" : ""
+              }`}
             >
-              <div className='md:w-[355px] h-[470px] md:mt-10 ml-6 w-[100%] px-6 bg-white shadow-md shadow-[#00000035] rounded-[20px] flex flex-col justify-center items-center md:hover:scale-105 duration-500 cursor-default'>
+              <div className='md:w-[355px] h-[470px] md:mt-10 w-[100%] px-6 bg-white shadow-md shadow-[#00000035] rounded-[20px] flex flex-col justify-center items-center md:hover:scale-105 duration-500 cursor-default'>
                 <h1 className='pt-20 pb-14 text-center text-3xl  tracking-[5px] font-light text-titleGray'>Pakiet 1</h1>
                 <div className='text-center  font-semibold text-2xl '>{desc}</div>
                 <div className='py-10 text-sm text-gray-500  text-center'>{desc2}</div>
@@ -90,6 +93,22 @@ export function OfferCards({props: data}) {
                   <div className='py-10 text-sm text-gray-500 text-center'>{currentTabData.desc6}</div>
                   <a href='https://m.me/patrycjadawidfotografia' target='blank'>
                     <button className='mx-auto py-1 px-10 mb-16 text-lg tracking-[4px] font-medium text-titleGray bg-[#EBDFFA] rounded-[50px] flex flex-row space-x-2 items-center '>
+                      <span>Umów się</span>
+                      <FaFacebookMessenger />
+                    </button>
+                  </a>
+                </div>
+              )}
+              {/* ############### Option 4 ############### */}
+              {descCount >= 7 && (
+                <div className='md:w-[355px] h-[470px] w-[100%] px-6 bg-white  mx-auto shadow-md shadow-[#00000035] rounded-[20px] flex flex-col justify-center items-center md:hover:scale-105 duration-500 cursor-default'>
+                  <h1 className='pt-20 pb-14 text-center text-3xl tracking-[5px] font-light text-titleGray'>
+                    Pakiet 4
+                  </h1>
+                  <div className='text-center font-semibold text-2xl'>{currentTabData.desc7}</div>
+                  <div className='py-10 text-sm text-gray-500 text-center'>{currentTabData.desc8}</div>
+                  <a href='https://m.me/patrycjadawidfotografia' target='blank'>
+                    <button className='mx-auto py-1 px-10 mb-16 text-lg tracking-[4px] font-medium text-titleGray bg-[#DFF0FA] rounded-[50px] flex flex-row space-x-2 items-center '>
                       <span>Umów się</span>
                       <FaFacebookMessenger />
                     </button>

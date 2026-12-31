@@ -6,7 +6,7 @@ function TypesOfSessions({
   return (
     <div id='sesje' className='max-w-[1100px] flex flex-col justify-center items-center mx-auto relative '>
       {/* HEADER */}
-      <h1 className='text-center py-16 text-4xl tracking-[5px] font-light text-titleGray'>Rodzaje sesji</h1>
+      <h2 className='text-center py-16 text-4xl tracking-[5px] font-light text-titleGray'>Rodzaje sesji</h2>
       <div className='w-full flex flex-col justify-center items-center mx-auto md:space-y-28 space-y-6'>
         <div data-aos='fade-left' className='w-full flex md:flex-row flex-col  justify-center items-start'>
           <img className='md:w-[50%] w-[80%] rounded-[15px] mx-auto' src={image1} loading='lazy'></img>

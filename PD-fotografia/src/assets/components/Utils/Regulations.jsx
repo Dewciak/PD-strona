@@ -5,12 +5,12 @@ import BackgroundImage from "../UI/BackgroundImage";
 
 function Regulations() {
   return (
-    <section id='RegulaminSesji' className='flex flex-col w-screen relative'>
+    <section id='RegulaminSesji' className='flex flex-col w-full relative'>
       <BackgroundImage />
       {/*  */}
       <Navbar />
       <div className=' h-[230px] md:mt-10 mt-14 bg-blue-100 flex items-center justify-center'>
-        <h1 className='text-center px-10  text-4xl tracking-[5px] font-light text-titleGray'>Regulamin Sesji</h1>
+        <h1 className='text-center px-4 sm:px-10 text-4xl tracking-[5px] font-light text-titleGray'>Regulamin Sesji</h1>
       </div>
       <div className='flex w-[90%] flex-col space-y-12 mx-auto max-w-[1080px] pt-16 mt h-auto justify-center items-center mb-32'>
         <p className='text-2xl font-bold text-center'>1. Postanowienia ogólne</p>

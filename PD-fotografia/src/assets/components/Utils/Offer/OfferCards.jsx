@@ -56,63 +56,75 @@ export function OfferCards({props: data}) {
               }`}
             >
               <div className='md:w-[355px] h-[470px] md:mt-10 w-[100%] px-6 bg-white shadow-md shadow-[#00000035] rounded-[20px] flex flex-col justify-center items-center md:hover:scale-105 duration-500 cursor-default'>
-                <h1 className='pt-20 pb-14 text-center text-3xl  tracking-[5px] font-light text-titleGray'>Pakiet 1</h1>
+                <h2 className='pt-20 pb-14 text-center text-3xl  tracking-[5px] font-light text-titleGray'>Pakiet 1</h2>
                 <div className='text-center  font-semibold text-2xl '>{desc}</div>
                 <div className='py-10 text-sm text-gray-500  text-center'>{desc2}</div>
-                <a href='https://m.me/patrycjadawidfotografia' target='blank'>
-                  <button className='mx-auto py-1 px-10 mb-16 text-lg tracking-[4px] font-medium text-titleGray bg-[#DFF0FA] rounded-[50px] flex flex-row space-x-2 items-center '>
+                <a
+                  href='https://m.me/patrycjadawidfotografia'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='mx-auto py-1 px-10 mb-16 text-lg tracking-[4px] font-medium text-titleGray bg-[#DFF0FA] rounded-[50px] flex flex-row space-x-2 items-center w-fit'
+                >
                     <span>Umów się</span>
                     <FaFacebookMessenger />
-                  </button>
-                </a>
+                  </a>
               </div>
 
               {/* ############### Option 2 ############### */}
               {descCount >= 3 && (
                 <div className='md:w-[355px] h-[470px] w-[100%] px-6 mx-auto bg-white shadow-md shadow-[#00000035] rounded-[20px] flex flex-col justify-center items-center md:hover:scale-105 duration-500 cursor-default'>
-                  <h1 className='pt-20 pb-14 mt-4 text-center text-3xl tracking-[5px] font-light text-titleGray'>
+                  <h2 className='pt-20 pb-14 mt-4 text-center text-3xl tracking-[5px] font-light text-titleGray'>
                     Pakiet 2
-                  </h1>
+                  </h2>
                   <div className='text-center  font-semibold text-2xl '>{desc3}</div>
                   <div className='py-10 text-sm text-gray-500 text-center'>{desc4}</div>
-                  <a href='https://m.me/patrycjadawidfotografia' target='blank'>
-                    <button className='mx-auto py-1 px-10 mb-16 text-lg tracking-[4px] font-medium text-titleGray bg-[#F9DFFA] rounded-[50px] flex flex-row space-x-2 items-center '>
+                  <a
+                  href='https://m.me/patrycjadawidfotografia'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='mx-auto py-1 px-10 mb-16 text-lg tracking-[4px] font-medium text-titleGray bg-[#F9DFFA] rounded-[50px] flex flex-row space-x-2 items-center w-fit'
+                >
                       <span>Umów się</span>
                       <FaFacebookMessenger />
-                    </button>
-                  </a>
+                    </a>
                 </div>
               )}
               {/* ############### Option 3 ############### */}
               {descCount >= 5 && (
                 <div className='md:w-[355px] h-[470px] w-[100%] px-6 bg-white  mx-auto shadow-md shadow-[#00000035] rounded-[20px] flex flex-col justify-center items-center md:hover:scale-105 duration-500 cursor-default'>
-                  <h1 className='pt-20 pb-14 text-center text-3xl tracking-[5px] font-light text-titleGray'>
+                  <h2 className='pt-20 pb-14 text-center text-3xl tracking-[5px] font-light text-titleGray'>
                     Pakiet 3
-                  </h1>
+                  </h2>
                   <div className='text-center font-semibold text-2xl'>{currentTabData.desc5}</div>
                   <div className='py-10 text-sm text-gray-500 text-center'>{currentTabData.desc6}</div>
-                  <a href='https://m.me/patrycjadawidfotografia' target='blank'>
-                    <button className='mx-auto py-1 px-10 mb-16 text-lg tracking-[4px] font-medium text-titleGray bg-[#EBDFFA] rounded-[50px] flex flex-row space-x-2 items-center '>
+                  <a
+                  href='https://m.me/patrycjadawidfotografia'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='mx-auto py-1 px-10 mb-16 text-lg tracking-[4px] font-medium text-titleGray bg-[#EBDFFA] rounded-[50px] flex flex-row space-x-2 items-center w-fit'
+                >
                       <span>Umów się</span>
                       <FaFacebookMessenger />
-                    </button>
-                  </a>
+                    </a>
                 </div>
               )}
               {/* ############### Option 4 ############### */}
               {descCount >= 7 && (
                 <div className='md:w-[355px] h-[470px] w-[100%] px-6 bg-white  mx-auto shadow-md shadow-[#00000035] rounded-[20px] flex flex-col justify-center items-center md:hover:scale-105 duration-500 cursor-default'>
-                  <h1 className='pt-20 pb-14 text-center text-3xl tracking-[5px] font-light text-titleGray'>
+                  <h2 className='pt-20 pb-14 text-center text-3xl tracking-[5px] font-light text-titleGray'>
                     Pakiet 4
-                  </h1>
+                  </h2>
                   <div className='text-center font-semibold text-2xl'>{currentTabData.desc7}</div>
                   <div className='py-10 text-sm text-gray-500 text-center'>{currentTabData.desc8}</div>
-                  <a href='https://m.me/patrycjadawidfotografia' target='blank'>
-                    <button className='mx-auto py-1 px-10 mb-16 text-lg tracking-[4px] font-medium text-titleGray bg-[#DFF0FA] rounded-[50px] flex flex-row space-x-2 items-center '>
+                  <a
+                  href='https://m.me/patrycjadawidfotografia'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='mx-auto py-1 px-10 mb-16 text-lg tracking-[4px] font-medium text-titleGray bg-[#DFF0FA] rounded-[50px] flex flex-row space-x-2 items-center w-fit'
+                >
                       <span>Umów się</span>
                       <FaFacebookMessenger />
-                    </button>
-                  </a>
+                    </a>
                 </div>
               )}
             </TabPanel>

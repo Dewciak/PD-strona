@@ -22,7 +22,7 @@ function Portfolio({portfolioImages}) {
         Portfolio
       </h2>
       <Gallery
-        images={imagesByCategory[sessionType.name] || []}
+        images={(imagesByCategory[sessionType.name] || []).map((img) => img.thumb)}
         sessionType={sessionType}
         setSessionType={setSessionType}
         setShowDialog={setShowDialog}
@@ -30,7 +30,7 @@ function Portfolio({portfolioImages}) {
       />
       {showDialog === true ? (
         <GalleryDialog
-          images={imagesByCategory[sessionType.name] || []}
+          images={(imagesByCategory[sessionType.name] || []).map((img) => img.full)}
           setShowDialog={setShowDialog}
           imageIndex={imageIndex}
           setImageIndex={setImageIndex}

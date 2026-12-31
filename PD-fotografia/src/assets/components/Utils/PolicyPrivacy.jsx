@@ -6,16 +6,16 @@ import {Link as RouterLink} from "react-router-dom";
 
 function PolicyPrivacy() {
   return (
-    <div id='PolitykaPrywatności' className='flex flex-col w-screen relative'>
+    <div id='PolitykaPrywatności' className='flex flex-col w-full relative'>
       <BackgroundImage />
       {/*  */}
       <Navbar />
-      <div className='w-screen h-[230px] md:mt-10 mt-14 bg-blue-100 flex items-center justify-center'>
+      <div className='w-full h-[230px] md:mt-10 mt-14 bg-blue-100 flex items-center justify-center'>
         <h1 className='text-center   text-4xl tracking-[5px] font-light text-titleGray'>Polityka Prywatności</h1>
       </div>
       <div className='flex flex-col w-[92%] space-y-12 mx-auto max-w-[1080px] pt-16 mt h-auto justify-center items-center mb-32'>
-        <div class='p-4 tracking-[0px] font-[Lora] text-myGray font-normal text-[17px] leading-[34px] whitespace-pre-line'>
-          <h1 class='text-2xl font-bold text-center'>§.1 Postanowienia Ogólne</h1>
+        <div className='p-4 tracking-[0px] font-[Lora] text-myGray font-normal text-[17px] leading-[34px] whitespace-pre-line'>
+          <h2 className='text-2xl font-bold text-center'>§.1 Postanowienia Ogólne</h2>
           <br />
           <p>
             1. Polityka prywatności określa, jak zbierane, przetwarzane i przechowywane są dane osobowe Użytkowników
@@ -52,11 +52,11 @@ function PolicyPrivacy() {
           </p>
           <br />
           <br />
-          <h1 class='text-2xl font-bold text-center'>§.2 Hosting</h1>
+          <h2 className='text-2xl font-bold text-center'>§.2 Hosting</h2>
           <br />
           <p>Serwis oraz domena jest hostowany na serwerach operatora hostinger.com.</p>
           <br />
-          <h1 class='text-2xl font-bold text-center'>§.3 Administrator Danych</h1> <br />
+          <h2 className='text-2xl font-bold text-center'>§.3 Administrator Danych</h2> <br />
           <p>
             Usługodawca jest administratorem danych swoich klientów. Jeżeli skontaktowałeś się ze mną poprzez moją
             stronę, to przetwarzam Twoje dane jak: imię, nazwisko, adres e-mail, numer telefonu oraz inne podane w
@@ -102,7 +102,7 @@ function PolicyPrivacy() {
             dotyczących prowadzenia działalności gospodarczej – 3 lata (jeśli przepis szczególny nie stanowi inaczej).
             <br />
           </p>
-          <h1 class='text-2xl font-bold text-center py-10'>§.4 Prawa Użytkowników</h1>
+          <h2 className='text-2xl font-bold text-center py-10'>§.4 Prawa Użytkowników</h2>
           <p>
             1. Użytkownik Strony ma prawo do:
             <br />
@@ -154,7 +154,7 @@ function PolicyPrivacy() {
             <br />
             <br />
           </p>
-          <h1 class='text-2xl font-bold text-center py-10'>§.5 Pliki Cookies</h1>
+          <h2 className='text-2xl font-bold text-center py-10'>§.5 Pliki Cookies</h2>
           <p>
             Witryna używa cookies. Są to niewielkie pliki tekstowe wysyłane przez serwer www i przechowywane przez
             oprogramowanie komputera przeglądarki. Kiedy przeglądarka ponownie połączy się ze stroną, witryna rozpoznaje
@@ -189,7 +189,7 @@ function PolicyPrivacy() {
             niezbędnych do wykonania danej funkcji.
             <br />
           </p>
-          <h1 class='text-2xl font-bold text-center py-10'>§.6 Postanowienia końcowe</h1>
+          <h2 className='text-2xl font-bold text-center py-10'>§.6 Postanowienia końcowe</h2>
           <p>
             1. Usługodawca ma prawo do wprowadzenia zmian w Polityce prywatności, przy czym prawa Użytkowników nie
             zostaną ograniczone.

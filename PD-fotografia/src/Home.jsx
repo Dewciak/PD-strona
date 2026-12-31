@@ -43,9 +43,12 @@ function App() {
       const sizes = media.media_details?.sizes;
       const url =
         sizes?.full?.source_url || sizes?.large?.source_url || sizes?.medium_large?.source_url || media.source_url;
+      // ~768px version for places shown at 300-500px (gallery thumbnails, tiles); full size stays for the lightbox
+      const thumb = sizes?.medium_large?.source_url || url;
       return {
         title: post.title.rendered.toLowerCase().replace(/[\s-]/g, ""),
         url: url,
+        thumb: thumb,
       };
     };
 
@@ -95,7 +98,7 @@ function App() {
               .filter((p) => p.categories.includes(cat.id))
               .map(getImageFromPost)
               .filter((img) => img?.url)
-              .map((img) => img.url),
+              .map((img) => ({full: img.url, thumb: img.thumb})),
           ])
         );
         setPortfolioImages(portfolioData);
@@ -106,7 +109,7 @@ function App() {
 
         // BlueBar (kategoria 13)
         const blueBarPost = posts.find((p) => p.categories.includes(13));
-        setBlueBarImage(getImageFromPost(blueBarPost)?.url || "");
+        setBlueBarImage(getImageFromPost(blueBarPost)?.thumb || "");
 
         // Offer (kategoria 14)
         const offerImageData = posts
@@ -114,7 +117,7 @@ function App() {
           .map(getImageFromPost)
           .filter((img) => img?.url)
           .sort((a, b) => a.title.localeCompare(b.title, undefined, {numeric: true}))
-          .map((img) => img.url);
+          .map((img) => img.thumb);
         setOfferImages(offerImageData);
 
         console.log("--- Pozostałe obrazy załadowane ---");

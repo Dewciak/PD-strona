@@ -78,7 +78,7 @@ function Dogs() {
   };
 
   return (
-    <div className='overflow-hidden md:overflow-visible relative'>
+    <div className='overflow-hidden md:overflow-visible md:overflow-x-clip relative'>
       <BackgroundImage />
       <Navbar />
       <ScrollToTop />

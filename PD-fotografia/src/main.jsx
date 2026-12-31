@@ -45,6 +45,45 @@ const router = createBrowserRouter([
   },
 ]);
 
+// Per-route <title> and canonical URL, so search engines don't treat every subpage as a copy of the home page
+const SITE_URL = "https://patrycjadfotografia.pl";
+const SITE_NAME = "Patrycja Dawid Fotografia";
+const PAGE_TITLES = {
+  "/oferta-psy": "Oferta – psy",
+  "/oferta-konie": "Oferta – konie",
+  "/oferta-wydarzenia": "Oferta – wydarzenia",
+  "/Polityka-Prywatności": "Polityka prywatności",
+  "/Regulamin-Sesji": "Regulamin sesji",
+};
+
+function applyRouteMeta(pathname) {
+  const path = decodeURI(pathname).replace(/\/+$/, "") || "/";
+  const known = path === "/" || path in PAGE_TITLES;
+  document.title = PAGE_TITLES[path] ? `${PAGE_TITLES[path]} | ${SITE_NAME}` : SITE_NAME;
+
+  const url = SITE_URL + encodeURI(path === "/" ? "/" : path);
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (canonical) canonical.href = url;
+  const ogUrl = document.querySelector('meta[property="og:url"]');
+  if (ogUrl) ogUrl.content = url;
+
+  // Unknown paths render the 404 component: keep them out of the index
+  let robots = document.querySelector('meta[name="robots"]');
+  if (!known) {
+    if (!robots) {
+      robots = document.createElement("meta");
+      robots.name = "robots";
+      document.head.appendChild(robots);
+    }
+    robots.content = "noindex";
+  } else if (robots) {
+    robots.remove();
+  }
+}
+
+applyRouteMeta(window.location.pathname);
+router.subscribe((state) => applyRouteMeta(state.location.pathname));
+
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <RouterProvider router={router} />

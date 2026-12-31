@@ -2,10 +2,10 @@ import React from "react";
 
 function BlueBar({blueBarImage}) {
   return (
-    <section id='BlueBar' className='w-screen bg-[#eef5f9] md:my-10  py-[0px] mt-12 md:mt-0 '>
+    <section id='BlueBar' className='w-full bg-[#eef5f9] md:my-10  py-[0px] mt-12 md:mt-0 '>
       <div className='max-w-[900px] flex-col flex mx-auto md:flex-row  justify-center items-center py-[30px]'>
         <div className='flex flex-col px-4 md:items-start  items-start justify-start h-full mx-auto md:w-[60%] '>
-          <p className='text-center mx-auto  lg:text-start lg:mx-0 whitespace-pre-line  md:text-2xl text-[24px] pb-6   tracking-[10px] leading-10 font-normal  bg-gradient-to-r from-blue-400 to-purple-500 inline-block text-transparent bg-clip-text '>
+          <p className='text-center mx-auto  lg:text-start lg:mx-0 whitespace-pre-line  md:text-2xl text-[20px] sm:text-[24px] pb-6 tracking-[6px] sm:tracking-[10px] leading-10 font-normal  bg-gradient-to-r from-blue-400 to-purple-500 inline-block text-transparent bg-clip-text '>
             KILKA&nbsp;POWODÓW DLACZEGO...
           </p>
           <p className='tracking-[1.7px]  text-myGray font-light text-[18px] leading-[32px]  md:mr-10 pb-6 md:pb-0'>

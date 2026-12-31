@@ -11,7 +11,7 @@ function About({aboutImage}) {
   return (
     <section id='about' className='max-w-[1050px] h-auto  mx-auto md:pt-24 mt-10 overflow-hidden  shadow-[#0000000d]'>
       <div className='w-full text-center '>
-        <h1 className='md:text-5xl text-4xl mt-10 md:mt-0 tracking-[5px] font-light'>Profesjonalna</h1>
+        <h2 className='md:text-5xl text-4xl mt-10 md:mt-0 tracking-[5px] font-light'>Profesjonalna</h2>
         <h2 className='md:text-xl text-xl md:py-4 py-2 mb-4 tracking-[5px] font-light text-gray-500  text-[17px] leading-[34px] '>
           fotografia zwierząt
         </h2>
@@ -41,9 +41,9 @@ function About({aboutImage}) {
         </div>
       </div>
       <div className='w-full flex flex-col mx-auto text-center mt-8'>
-        <h1 className='text-center w-full text-xl tracking-[5px] font-light'>
+        <h2 className='text-center w-full text-xl tracking-[5px] font-light'>
           A to moje <span className='text-blue-400 tracking-[5px] font-light'>pupile</span> :)
-        </h1>
+        </h2>
         <div className='w-[300px] h-14 mx-auto mt-2 flex flex-row justify-center items-center gap-x-2'>
           {myAnimals.map((animal, index) => (
             <img src={animal} key={index} loading='lazy' className='w-[20%] rounded-[50%]'></img>

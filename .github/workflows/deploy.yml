@@ -36,7 +36,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           find . -not -path './.git/*' -not -name '.git' -delete
-          cp -r $GITHUB_WORKSPACE/PD-fotografia/dist/* .
+          # "dist/." (not "dist/*") also copies dotfiles such as .htaccess
+          cp -r $GITHUB_WORKSPACE/PD-fotografia/dist/. .
           git add -A
           git diff --cached --quiet || {
             git commit -m "Deploy $(date +'%Y-%m-%d %H:%M:%S')"

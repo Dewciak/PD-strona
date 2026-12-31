@@ -16,7 +16,7 @@ export function Tabs({children, value, className = ""}) {
   );
 }
 
-export function TabsHeader({children, className = "", indicatorProps, activeValue}) {
+export function TabsHeader({children, className = ""}) {
   return (
     <div role='tablist' className={`flex ${className}`}>
       {children}
@@ -24,7 +24,7 @@ export function TabsHeader({children, className = "", indicatorProps, activeValu
   );
 }
 
-export function TabsBody({children, className = "", animate, activeValue}) {
+export function TabsBody({children, className = "", activeValue}) {
   const [displayedValue, setDisplayedValue] = useState(activeValue);
   const [isAnimating, setIsAnimating] = useState(false);
 
@@ -55,7 +55,7 @@ export function TabsBody({children, className = "", animate, activeValue}) {
   );
 }
 
-export function Tab({children, value, onClick, className = ""}) {
+export function Tab({children, onClick, className = ""}) {
   return (
     <button
       role='tab'
@@ -67,7 +67,7 @@ export function Tab({children, value, onClick, className = ""}) {
   );
 }
 
-export function TabPanel({children, value, className = "", isActive = false, isAnimating = false}) {
+export function TabPanel({children, className = "", isActive = false, isAnimating = false}) {
   if (!isActive) return null;
 
   return (

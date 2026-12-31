@@ -1,4 +1,4 @@
-import React, {useState} from "react";
+import {useState} from "react";
 import {Link as RouterLink} from "react-router-dom";
 import {IoMenu, AiOutlineClose} from "../UI/Icons";
 import Logo from "../../images/nav-logo.png";

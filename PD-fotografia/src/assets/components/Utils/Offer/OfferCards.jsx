@@ -46,7 +46,7 @@ export function OfferCards({props: data}) {
         >
           {/* ############### Option 1 ############### */}
 
-          {data.map(({value, desc, desc2, desc3, desc4, desc5, desc6, amount}) => (
+          {data.map(({value, desc, desc2, desc3, desc4}) => (
             <TabPanel
               key={value}
               value={value}

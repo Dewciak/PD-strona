@@ -1,4 +1,4 @@
-import React, {useState, useEffect, useRef} from "react";
+import {useState, useEffect, useRef} from "react";
 
 const Slideshow = ({slides, delay = 0, initialDelay = 0, width, height}) => {
   const [currentSlideIndex, setCurrentSlideIndex] = useState(0);
@@ -43,8 +43,9 @@ const Slideshow = ({slides, delay = 0, initialDelay = 0, width, height}) => {
         <img
           key={index}
           src={slide}
-          alt={`Slide ${index + 1}`}
+          alt=''
           loading={index === 0 ? "eager" : "lazy"}
+          fetchpriority={index === 0 ? "high" : "auto"}
           className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
             index === currentSlideIndex ? "opacity-100" : "opacity-0"
           }`}

@@ -13,7 +13,6 @@ export default defineConfig({
           vendor: ["react", "react-dom"],
           router: ["react-router-dom"],
           animations: ["aos"],
-          icons: ["@fortawesome/react-fontawesome", "@fortawesome/free-solid-svg-icons"],
           utils: ["date-fns", "react-scroll", "react-day-picker"],
         },
       },
@@ -46,6 +45,5 @@ export default defineConfig({
   // Optimize dependencies
   optimizeDeps: {
     include: ["react", "react-dom", "react-router-dom"],
-    exclude: ["@fortawesome/fontawesome-svg-core"],
   },
 });

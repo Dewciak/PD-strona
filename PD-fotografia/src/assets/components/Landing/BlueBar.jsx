@@ -1,4 +1,3 @@
-import React from "react";
 
 function BlueBar({blueBarImage}) {
   return (
@@ -20,7 +19,7 @@ function BlueBar({blueBarImage}) {
           </p>
         </div>
         <div className='md:w-[37%] w-[90%] h-full my-4 md:my-0'>
-          <img src={blueBarImage} loading='lazy'></img>
+          <img src={blueBarImage} alt='' loading='lazy'></img>
         </div>
       </div>
     </section>

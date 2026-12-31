@@ -1,8 +1,6 @@
-import React from "react";
 import Navbar from "./NavbarLink";
 import BackgroundImage from "../UI/BackgroundImage";
 import Footer from "./Footer";
-import {Link as RouterLink} from "react-router-dom";
 
 function PolicyPrivacy() {
   return (

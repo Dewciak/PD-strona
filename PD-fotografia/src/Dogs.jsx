@@ -13,13 +13,13 @@ import {
   cardsContent,
   questionsContent,
 } from "./assets/components/TextContent/DogsOffer";
-import {aosInnit} from "./assets/Hooks/aosInnit";
+import {useAosInit} from "./assets/Hooks/aosInnit";
 import BackgroundImage from "./assets/components/UI/BackgroundImage";
 import {useEffect, useState} from "react";
 
 function Dogs() {
   const [images, setImages] = useState([]);
-  aosInnit();
+  useAosInit();
 
   useEffect(() => {
     const fetchDogsImages = async () => {

@@ -21,12 +21,12 @@ function HeroLeftSide() {
         Zajmuję się fotografią psów i koni. Pokazanie ich atutów oraz charakteru to coś co definiuje moje zdjęcia.
         Zapewnij sobie świetną pamiątkę ze swoim pupilem!
       </h2>
-      <ScrollTo activeClass='active' to='Portfolio' spy={true} smooth={true} offset={-70} duration={500}>
+      <ScrollTo href='#portfolio' to='portfolio' smooth={true} offset={-70} duration={500}>
         <div className='w-[130px] cursor-pointer mt-6 flex justify-center items-center py-1 rounded-[50px] bg-gradient-to-r from-[#66c4fb] to-purple-400 hover:from-[#72cbfe] hover:to-purple-200'>
           <div className='rounded-[50px] tracking-[1px] flex items-center justify-center mx-auto bg-white mr-auto w-[122px] py-1 text-[17px] font-bold text-black hover:text-[#9b9b9b]'>
-            <button className='text-center text-lg font-normal bg-gradient-to-r from-[#56c0fd] to-purple-400 hover:from-[#72cbfe] hover:to-purple-200 inline-block text-transparent bg-clip-text'>
+            <span className='text-center text-lg font-normal bg-gradient-to-r from-[#56c0fd] to-purple-400 hover:from-[#72cbfe] hover:to-purple-200 inline-block text-transparent bg-clip-text'>
               Portfolio
-            </button>
+            </span>
           </div>
         </div>
       </ScrollTo>

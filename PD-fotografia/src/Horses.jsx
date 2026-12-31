@@ -11,7 +11,7 @@ import OfferPageAbout from "./assets/components/Utils/Offer/OfferPageAbout";
 import OfferPageHeader from "./assets/components/Utils/Offer/OfferPageHeader";
 import TypesOfSessions from "./assets/components/Utils/Offer/TypesOfSessions";
 import ScrollToTop from "./assets/components/Utils/ScrollToTop";
-import {aosInnit} from "./assets/Hooks/aosInnit";
+import {useAosInit} from "./assets/Hooks/aosInnit";
 import Bg from "./assets/images/Horses/background.webp";
 import Questions from "./Questions";
 import BackgroundImage from "./assets/components/UI/BackgroundImage";
@@ -19,7 +19,7 @@ import {useEffect, useState} from "react";
 
 function Horses() {
   const [images, setImages] = useState([]);
-  aosInnit();
+  useAosInit();
 
   useEffect(() => {
     const fetchHorsesImages = async () => {

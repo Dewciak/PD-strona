@@ -1,4 +1,3 @@
-import React from "react";
 import {DayPicker} from "react-day-picker";
 import {pl} from "date-fns/locale";
 import "react-day-picker/dist/style.css";
@@ -65,6 +64,16 @@ const Callendar = ({bookedDates, availableDates, selectedDate, onSelectDate}) =>
         .dot.gray { background: #f3f4f6; border: 1px solid #d1d5db; }
         /* Resetujemy domyślne zaznaczenie kliknięciem, bo chcemy tylko widok */
         .rdp-day_selected:not(.rdp-day_outside) { background: transparent; color: inherit; }\
+        /* Very narrow phones (320px): 7 default 44px day cells don't fit */
+        @media (max-width: 359px) {
+          .calendar-card { padding: 12px; }
+          .calendar-card .rdp-root {
+            --rdp-day-width: 36px;
+            --rdp-day-height: 36px;
+            --rdp-day_button-width: 34px;
+            --rdp-day_button-height: 34px;
+          }
+        }
         .rdp-chevron {
             color: #56c0fd !important;
             fill: #56c0fd !important;

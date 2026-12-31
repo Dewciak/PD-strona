@@ -10,7 +10,7 @@ import Offer from "./assets/components/Landing/Offer";
 import Contact from "./assets/components/Landing/Contact";
 import Footer from "./assets/components/Utils/Footer";
 import BackgroundImage from "./assets/components/UI/BackgroundImage";
-import {aosInnit} from "./assets/Hooks/aosInnit";
+import {useAosInit} from "./assets/Hooks/aosInnit";
 
 function App() {
   const [heroSlides, setHeroSlides] = useState([[], [], [], []]);
@@ -25,7 +25,7 @@ function App() {
   const [sections, setSections] = useState(null);
 
   // AOS wywołujemy tutaj - to naprawia błąd "Invalid hook call"
-  aosInnit();
+  useAosInit();
 
   useEffect(() => {
     // Pobieramy sekcje do Navbara po zamontowaniu komponentu
@@ -67,7 +67,7 @@ function App() {
 
         const heroSlidesFormatted = [];
         for (let i = 0; i < heroImageData.length && heroSlidesFormatted.length < 4; i += 2) {
-          heroSlidesFormatted.push([heroImageData[i].url, heroImageData[i + 1]?.url || heroImageData[i].url]);
+          heroSlidesFormatted.push([heroImageData[i].thumb, heroImageData[i + 1]?.thumb || heroImageData[i].thumb]);
         }
         setHeroSlides(heroSlidesFormatted);
         console.log("--- Hero załadowane ---");

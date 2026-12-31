@@ -6,37 +6,39 @@ const GalleryDialog = ({images = [], setShowDialog, imageIndex, setImageIndex}) 
   const thumbnailsRef = useRef(null);
   const activeThumbnailRef = useRef(null);
 
-  function showNextImage() {
+  const showNextImage = useCallback(() => {
     setImageIndex((index) => {
       if (index >= images.length - 1) {
         return 0;
       }
       return index + 1;
     });
-  }
-  function showPrevImage() {
+  }, [images.length, setImageIndex]);
+  const showPrevImage = useCallback(() => {
     setImageIndex((index) => {
       if (index <= 0) return images.length - 1;
 
       return index - 1;
     });
-  }
+  }, [images.length, setImageIndex]);
   const handleKeyDown = useCallback(
     (event) => {
       if (event.key === "ArrowRight") {
         showNextImage();
       } else if (event.key === "ArrowLeft") {
         showPrevImage();
+      } else if (event.key === "Escape") {
+        setShowDialog(false);
       }
     },
-    [showNextImage, showPrevImage]
+    [showNextImage, showPrevImage, setShowDialog]
   );
   useEffect(() => {
     window.addEventListener("keydown", handleKeyDown);
     return () => {
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, []);
+  }, [handleKeyDown]);
 
   useEffect(() => {
     if (activeThumbnailRef.current && thumbnailsRef.current) {
@@ -63,6 +65,7 @@ const GalleryDialog = ({images = [], setShowDialog, imageIndex, setImageIndex}) 
       <div onClick={() => setShowDialog(false)} className='fixed top-0 left-0 z-[15] w-full h-full bg-[#000000c1] '>
         <button
           onClick={() => setShowDialog(false)}
+          aria-label='Zamknij'
           className=' text-6xl z-[16] md:left-[94%] left-[90%] text-white relative md:top-[3vh] top-[1vh] '
         >
           ×
@@ -73,6 +76,7 @@ const GalleryDialog = ({images = [], setShowDialog, imageIndex, setImageIndex}) 
         <div className='relative w-full flex items-center justify-center'>
           <button
             onClick={(e) => { e.stopPropagation(); showPrevImage(); }}
+            aria-label='Poprzednie zdjęcie'
             className='absolute left-2 sm:left-4 z-10 bg-white/90 hover:bg-white w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center duration-200 shadow-lg'
           >
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 sm:w-5 sm:h-5 text-gray-700">
@@ -88,6 +92,7 @@ const GalleryDialog = ({images = [], setShowDialog, imageIndex, setImageIndex}) 
           />
           <button
             onClick={(e) => { e.stopPropagation(); showNextImage(); }}
+            aria-label='Następne zdjęcie'
             className='absolute right-2 sm:right-4 z-10 bg-white/90 hover:bg-white w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center duration-200 shadow-lg'
           >
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 sm:w-5 sm:h-5 text-gray-700">

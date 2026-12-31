@@ -1,4 +1,3 @@
-import React from "react";
 import {Accordion, AccordionHeader, AccordionBody} from "../UI/Accordion";
 import {useState} from "react";
 

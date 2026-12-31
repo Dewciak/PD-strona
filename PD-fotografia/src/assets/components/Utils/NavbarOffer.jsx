@@ -1,4 +1,4 @@
-import React, {useState} from "react";
+import {useState} from "react";
 import {IoMenu, AiOutlineClose, MdOutlineArrowBackIos} from "../UI/Icons";
 import {Link} from "react-scroll";
 import {Link as RouterLink} from "react-router-dom";
@@ -45,6 +45,7 @@ function Navbar() {
   // Nav item component
   const NavItem = ({item, mobile = false}) => (
     <Link
+      href={`#${item.id}`}
       activeClass='active'
       to={mobile ? item.mobileTo || item.id : item.id}
       spy={true}

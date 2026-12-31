@@ -1,7 +1,7 @@
 import AOS from "aos";
 import {useEffect, useRef} from "react";
 
-export const aosInnit = () => {
+export const useAosInit = () => {
   const samtRef = useRef(0);
 
   useEffect(() => {
@@ -27,4 +27,4 @@ export const aosInnit = () => {
   }, []);
 };
 
-export default aosInnit;
+export default useAosInit;

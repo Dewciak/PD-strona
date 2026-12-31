@@ -13,6 +13,10 @@ module.exports = {
   plugins: ['react-refresh'],
   rules: {
     'react/jsx-no-target-blank': 'off',
+    // plain JS project without PropTypes
+    'react/prop-types': 'off',
+    // lowercase fetchpriority is passed straight to the DOM by React 18.2
+    'react/no-unknown-property': ['error', { ignore: ['fetchpriority'] }],
     'react-refresh/only-export-components': [
       'warn',
       { allowConstantExport: true },

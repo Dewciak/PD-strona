@@ -1,4 +1,4 @@
-import React, {useState, useEffect} from "react";
+import {useState, useEffect} from "react";
 import desktopBg from "../../images/bg3.webp";
 import mobileBg from "../../images/bg-mobile2.webp";
 

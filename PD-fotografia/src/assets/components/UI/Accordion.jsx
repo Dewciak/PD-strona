@@ -16,7 +16,7 @@ export function Accordion({children, open, icon, className = ""}) {
   );
 }
 
-export function AccordionHeader({children, onClick, className = "", icon, open}) {
+export function AccordionHeader({children, onClick, className = "", icon}) {
   return (
     <button
       type='button'

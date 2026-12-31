@@ -1,4 +1,3 @@
-import React from "react";
 
 // Menu Icon (Hamburger)
 export const IoMenu = ({size = 24, className = ""}) => (

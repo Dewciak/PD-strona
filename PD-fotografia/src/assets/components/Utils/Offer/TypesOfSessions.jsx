@@ -1,4 +1,3 @@
-import AOS from "aos";
 
 function TypesOfSessions({
   props: {image1, image2, image3, image4, header1, text1, header2, text2, header3, text3, header4, text4},

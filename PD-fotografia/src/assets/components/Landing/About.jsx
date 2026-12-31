@@ -1,5 +1,4 @@
 import "aos/dist/aos.css";
-import React from "react";
 
 import Dog1 from "../../images/AboutMe/dog1.webp";
 import Dog2 from "../../images/AboutMe/dog3.jpg";
@@ -37,7 +36,7 @@ function About({aboutImage}) {
         </div>
 
         <div data-aos='slide-left' className='md:ml-auto mx-auto '>
-          <img src={aboutImage} className=' md:w-[500px] mx-auto w-[90%] rounded-xl' loading='lazy'></img>
+          <img src={aboutImage} alt='Patrycja Dawid' className=' md:w-[500px] mx-auto w-[90%] rounded-xl' loading='lazy'></img>
         </div>
       </div>
       <div className='w-full flex flex-col mx-auto text-center mt-8'>
@@ -46,7 +45,7 @@ function About({aboutImage}) {
         </h2>
         <div className='w-[300px] h-14 mx-auto mt-2 flex flex-row justify-center items-center gap-x-2'>
           {myAnimals.map((animal, index) => (
-            <img src={animal} key={index} loading='lazy' className='w-[20%] rounded-[50%]'></img>
+            <img src={animal} key={index} alt='' loading='lazy' className='w-[20%] rounded-[50%]'></img>
           ))}
         </div>
       </div>

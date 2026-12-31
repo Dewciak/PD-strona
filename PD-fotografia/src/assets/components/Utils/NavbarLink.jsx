@@ -51,9 +51,11 @@ function MobileNavbar({isMenuOpen, toggleMenu}) {
       >
         <ul className='z-10 text-black m-4 flex flex-col items-center cursor-pointer'>
           {navItems.map((item, index) => (
-            <RouterLink key={index} to='/PD-strona' onClick={() => handleNavigation(item.mobilePath)}>
-              <li className='text-2xl p-4 font-light tracking-[5px] text-titleGray'>{item.title}</li>
-            </RouterLink>
+            <li key={index} className='text-2xl p-4 font-light tracking-[5px] text-titleGray'>
+              <RouterLink to='/' onClick={() => handleNavigation(item.mobilePath)}>
+                {item.title}
+              </RouterLink>
+            </li>
           ))}
         </ul>
       </div>
@@ -74,9 +76,11 @@ function DesktopNavbar() {
     <div className='w-full bg-white hidden fixed mx-auto h-8 md:flex flex-row py-10 justify-center items-center top-0 left-1/2 -translate-x-1/2 z-10'>
       <ul className='hidden md:flex flex-row gap-x-16 items-center cursor-pointer absolute bg-transparent'>
         {navItems.map((item, index) => (
-          <RouterLink key={index} to='/' onClick={() => handleNavigation(item.desktopPath)}>
-            <li className='font-light hover:text-[#0009] text-lg tracking-[5px] text-titleGray'>{item.title}</li>
-          </RouterLink>
+          <li key={index} className='font-light hover:text-[#0009] text-lg tracking-[5px] text-titleGray'>
+            <RouterLink to='/' onClick={() => handleNavigation(item.desktopPath)}>
+              {item.title}
+            </RouterLink>
+          </li>
         ))}
       </ul>
 

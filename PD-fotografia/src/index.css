@@ -15,7 +15,15 @@ html {
   font-weight: 500;
 }
 
-.active li {
+/* Links inside menu items take the item's look (the global * rule would override it) */
+li > a {
+  color: inherit;
+  letter-spacing: inherit;
+  font-weight: inherit;
+}
+
+.active li,
+li:has(> .active) {
   color: #5da9e7;
 }
 
@@ -28,7 +36,8 @@ li::after {
   transition: 0.3s;
 }
 
-.active li::after {
+.active li::after,
+li:has(> .active)::after {
   width: 100%;
 }
 

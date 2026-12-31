@@ -61,7 +61,7 @@ function Contact() {
     <section id='contact' className='max-w-[850px] px-4 flex flex-col items-center mx-auto md:mb-10 md:pt-6 pt-0 pb-4'>
       <header className='text-center'>
         <h2 className='text-5xl md:text-6xl tracking-[5px] font-light text-titleGray'>Skontaktuj</h2>
-        <h2 className='text-2xl tracking-[5px] font-light text-[#56C0FD] md:mt-0'>się ze mną!</h2>
+        <h2 className='text-2xl tracking-[5px] font-light text-[#1A8FD6] md:mt-0'>się ze mną!</h2>
       </header>
       <Socials />
 
@@ -99,13 +99,13 @@ function Contact() {
                 type='submit'
                 onClick={handleSubmitClick}
                 id='ContactButton'
-                className='rounded-[50px] w-full ml-auto  tracking-normal mt-4 font-medium bg-[#AB47BC] text-white/90  py-[6px] text-[17px]  hover:text-[#9b9b9b]'
+                className='rounded-[50px] w-full ml-auto  tracking-normal mt-4 font-medium bg-[#AB47BC] text-white  py-[6px] text-[17px]  hover:text-[#9b9b9b]'
               >
                 Wyślij
               </button>
               <div className='flex items-start ml-2 pb-4 mt-4'>
                 <input type='checkbox' id='checkbox' className='mt-1 mr-2' onChange={handleCheckboxChange} />
-                <label htmlFor='checkbox' className='text-xs text-gray-400  font-light'>
+                <label htmlFor='checkbox' className='text-xs text-gray-500  font-light'>
                   Oświadczam, iż przeczytałem/am
                   <RouterLink to='Polityka-Prywatności' onClick={() => window.scrollTo(0, 0)}>
                     {" "}

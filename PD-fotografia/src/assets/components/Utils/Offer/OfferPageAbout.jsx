@@ -22,9 +22,9 @@ function OfferPageAbout({
           <h1 className='text-center text-4xl md:text-6xl md:mt-[0px] tracking-[5px] font-light text-titleGray'>
             {mainHeader}
           </h1>
-          <h3 className='text-center text-[#747474] mt-4 text-sm tracking-[0px] font-[Lora] font-normal text-[20px] leading-[34px]'>
+          <p className='text-center text-[#747474] mt-4 text-sm tracking-[0px] font-[Lora] font-normal text-[20px] leading-[34px]'>
             {mainHeaderDescription}
-          </h3>
+          </p>
           <section
             id='o-mnie'
             className='mx-auto flex py-6 flex-col text-lg tracking-wide md:w-[min(970px,90%)] w-[80%] md:mt-12 mt-6'
@@ -32,9 +32,9 @@ function OfferPageAbout({
             <h2 className='tracking-[5px] font-light bg-gradient-to-r from-blue-400 to-purple-500 inline-block text-transparent bg-clip-text'>
               {secondHeader}
             </h2>
-            <h3 className='mt-6 text-base text-left tracking-[0px] font-[Lora] text-myGray font-normal text-[17px] leading-[34px]'>
+            <p className='mt-6 text-base text-left tracking-[0px] font-[Lora] text-myGray font-normal text-[17px] leading-[34px]'>
               {secondHeaderDescription}
-            </h3>
+            </p>
           </section>
 
           <div className='w-full flex md:flex-row flex-col-reverse mt-10'>
@@ -43,19 +43,19 @@ function OfferPageAbout({
                 {aboutHeader0}
               </h2>
               <p className='md:px-6 px-4 text-left tracking-[0px] font-[Lora] text-myGray font-normal text-[17px] leading-[34px]'>
-                <span className='text-blue-400 font-semibold tracking-[0px] font-[Lora] text-[17px] leading-[34px]'>
+                <span className='text-[#076eed] font-semibold tracking-[0px] font-[Lora] text-[17px] leading-[34px]'>
                   {aboutHeader1}
                 </span>{" "}
                 {aboutText1}
                 <br></br>
                 <br></br>
-                <span className='text-blue-400 font-semibold tracking-[0px] font-[Lora] text-[17px] leading-[34px]'>
+                <span className='text-[#076eed] font-semibold tracking-[0px] font-[Lora] text-[17px] leading-[34px]'>
                   {aboutHeader2}
                 </span>{" "}
                 {aboutText2}
                 <br></br>
                 <br></br>
-                <span className='text-blue-400 font-semibold tracking-[0px] font-[Lora] text-[17px] leading-[34px]'>
+                <span className='text-[#076eed] font-semibold tracking-[0px] font-[Lora] text-[17px] leading-[34px]'>
                   {aboutHeader3}
                 </span>{" "}
                 {aboutText3}

@@ -11,7 +11,7 @@ function Footer() {
             onClick={() => {
               window.scrollTo(0, 0);
             }}
-            className='  md:w-[50%]  h-full'
+            className='md:w-[50%] h-full py-1.5 md:py-0'
           >
             <span className='hover:text-gray-500 tracking-[5px] text-center font-light text-titleGray'>
               Regulamin Sesji
@@ -22,7 +22,7 @@ function Footer() {
             onClick={() => {
               window.scrollTo(0, 0);
             }}
-            className='  md:w-[50%]  h-full'
+            className='md:w-[50%] h-full py-1.5 md:py-0'
           >
             <span className='hover:text-gray-500 tracking-[5px] font-light text-titleGray text-center'>
               Polityka Prywatności

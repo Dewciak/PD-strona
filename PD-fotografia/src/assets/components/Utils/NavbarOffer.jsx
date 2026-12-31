@@ -21,52 +21,52 @@ function Navbar() {
 
   // Back to Home link component
   const BackToHomeLink = ({mobile = false}) => (
-    <RouterLink
-      to='/'
-      onClick={() => {
-        window.scrollTo({top: 0, behavior: "smooth"});
-        if (mobile) toggleMobileMenu();
-      }}
-      className='flex flex-row items-center justify-start space-x-1'
+    <li
+      className={
+        mobile
+          ? "text-2xl p-4 font-light tracking-[5px] text-titleGray"
+          : "font-light hover:text-[#0009] text-lg tracking-[5px] text-titleGray"
+      }
     >
-      <MdOutlineArrowBackIos className='mb-2' />
-      <li
-        className={
-          mobile
-            ? "text-2xl p-4 font-light tracking-[5px] text-titleGray"
-            : "font-light hover:text-[#0009] text-lg tracking-[5px] text-titleGray"
-        }
+      <RouterLink
+        to='/'
+        onClick={() => {
+          window.scrollTo({top: 0, behavior: "smooth"});
+          if (mobile) toggleMobileMenu();
+        }}
+        className='flex flex-row items-center justify-start space-x-1'
       >
-        Główna
-      </li>
-    </RouterLink>
+        <MdOutlineArrowBackIos className='mb-2' />
+        <span className='[letter-spacing:inherit] [font-weight:inherit] [color:inherit]'>Główna</span>
+      </RouterLink>
+    </li>
   );
 
   // Nav item component
   const NavItem = ({item, mobile = false}) => (
-    <Link
-      href={`#${item.id}`}
-      activeClass='active'
-      to={mobile ? item.mobileTo || item.id : item.id}
-      spy={true}
-      smooth={true}
-      offset={-70}
-      duration={500}
-      onClick={() => {
-        window.location.hash = item.id;
-        if (mobile) toggleMobileMenu();
-      }}
+    <li
+      className={
+        mobile
+          ? "text-2xl p-4 font-light tracking-[5px] text-titleGray"
+          : "font-light hover:text-[#0009] text-lg tracking-[5px] text-titleGray"
+      }
     >
-      <li
-        className={
-          mobile
-            ? "text-2xl p-4 font-light tracking-[5px] text-titleGray"
-            : "font-light hover:text-[#0009] text-lg tracking-[5px] text-titleGray"
-        }
+      <Link
+        href={`#${item.id}`}
+        activeClass='active'
+        to={mobile ? item.mobileTo || item.id : item.id}
+        spy={true}
+        smooth={true}
+        offset={-70}
+        duration={500}
+        onClick={() => {
+          window.location.hash = item.id;
+          if (mobile) toggleMobileMenu();
+        }}
       >
         {item.label}
-      </li>
-    </Link>
+      </Link>
+    </li>
   );
 
   return (

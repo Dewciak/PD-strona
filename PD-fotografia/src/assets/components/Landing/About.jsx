@@ -41,7 +41,7 @@ function About({aboutImage}) {
       </div>
       <div className='w-full flex flex-col mx-auto text-center mt-8'>
         <h2 className='text-center w-full text-xl tracking-[5px] font-light'>
-          A to moje <span className='text-blue-400 tracking-[5px] font-light'>pupile</span> :)
+          A to moje <span className='text-[#076eed] tracking-[5px] font-light'>pupile</span> :)
         </h2>
         <div className='w-[300px] h-14 mx-auto mt-2 flex flex-row justify-center items-center gap-x-2'>
           {myAnimals.map((animal, index) => (

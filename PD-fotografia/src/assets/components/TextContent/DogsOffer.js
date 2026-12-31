@@ -62,7 +62,7 @@ export const cardsContent = [
     desc5: "12 zdjęć - 500zł",
     desc6: "Możliwość dokupienia kolejnego ujęcia w cenie 30 zł",
     //   czwarta karta
-    desc7: "30 zdjęć - 1100 zł",
+    desc7: "30-40 zdjęć - 1100\u00A0zł",
     desc8: "Zdjęcia wybrane przeze mnie, odbitki z sesji gratis",
   },
   {
